@@ -1,0 +1,1 @@
+Temporary™ links to the rules at wikipedia.org:&emsp;&emsp;**[French Tarot](https://en.wikipedia.org/wiki/French_Tarot#Deck)**&emsp;|&emsp;French Belote: [Common rules](https://en.wikipedia.org/wiki/Belote#Rules) / **[French variant](https://en.wikipedia.org/wiki/Belote#French_Belote)**
